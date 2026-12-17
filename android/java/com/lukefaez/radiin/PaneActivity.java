@@ -1,4 +1,4 @@
-package dev.radiin.app;
+package com.lukefaez.radiin;
 
 import android.app.Activity;
 import android.content.res.Configuration;

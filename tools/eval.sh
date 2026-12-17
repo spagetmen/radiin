@@ -19,7 +19,7 @@ source "$(dirname "$0")/env.sh"
 find_adb
 
 b64=$(printf '%s' "$source_text" | base64 | tr -d '\r\n')
-reply=$("$adb" shell "am broadcast -n dev.radiin.app/.DevReceiver --es b64 '$b64'" </dev/null | tr -d '\r')
+reply=$("$adb" shell "am broadcast -n com.lukefaez.radiin/.DevReceiver --es b64 '$b64'" </dev/null | tr -d '\r')
 pattern='data="(.*)"'
 if [[ $reply =~ $pattern ]]; then
     echo "${BASH_REMATCH[1]}"

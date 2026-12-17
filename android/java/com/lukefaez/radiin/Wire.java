@@ -1,4 +1,4 @@
-package dev.radiin.app;
+package com.lukefaez.radiin;
 
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;

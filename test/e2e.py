@@ -20,7 +20,7 @@ import subprocess
 import sys
 import time
 
-PKG = "dev.radiin.app"
+PKG = "com.lukefaez.radiin"
 BACKUP = pathlib.Path(__file__).resolve().parent.parent / "build" / "e2e-config-backup.jdn"
 KEYS = {"a": 0x130, "b": 0x131, "x": 0x132, "y": 0x133, "l1": 0x134, "r1": 0x135,
         "select": 0x136, "start": 0x137, "l3": 0x138, "r3": 0x139, "guide": 0x8B}

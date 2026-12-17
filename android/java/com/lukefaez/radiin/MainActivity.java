@@ -1,4 +1,4 @@
-package dev.radiin.app;
+package com.lukefaez.radiin;
 
 /** The exported launcher entry. Ignores whatever Intent it was started with. */
 public final class MainActivity extends PaneActivity {

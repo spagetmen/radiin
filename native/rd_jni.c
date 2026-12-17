@@ -147,7 +147,7 @@ EXPORT jint JNI_OnLoad(JavaVM *jvm, void *reserved) {
     (void)reserved;
     g_jvm = jvm;
     if ((*jvm)->GetEnv(jvm, (void **)&env, JNI_VERSION_1_6) != JNI_OK) return JNI_ERR;
-    if (!(local = (*env)->FindClass(env, "dev/radiin/app/Vm"))) return JNI_ERR;
+    if (!(local = (*env)->FindClass(env, "com/lukefaez/radiin/Vm"))) return JNI_ERR;
     g_vm_class = (jclass)(*env)->NewGlobalRef(env, local);
     (*env)->DeleteLocalRef(env, local);
     if (!g_vm_class) return JNI_ERR;

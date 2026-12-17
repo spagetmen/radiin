@@ -38,7 +38,7 @@
     :write (do (put files (in a 0) (in a 1)) nil)
     :surface (do (put surfaces (in a 0) a) nil)
     :surface-close (do (put surfaces (in a 0) nil) nil)
-    :status @{:package "dev.radiin.app"}
+    :status @{:package "com.lukefaez.radiin"}
     :apps @[@{:label "Termux" :package "com.termux"}]
     :log (do (array/push logs (in a 0)) nil)
     :can-overlay false
