@@ -148,6 +148,7 @@ build_apk() {
 sign_apk() {
     # A local self-signed key. Keep it: updates must be signed by the same one.
     # It is not a release key: never publish an APK signed with it.
+    # v1 off and alignment preserved keep the signature copyable onto a rebuild.
     if [[ ! -f .keys/radiin.jks ]]; then
         mkdir -p .keys
         "${jdk_bin}keytool$exe" -genkeypair -keystore .keys/radiin.jks -storepass radiin-local -alias radiin \
@@ -155,7 +156,8 @@ sign_apk() {
     fi
     "${jdk_bin}java$exe" -jar "$build_tools/lib/apksigner.jar" sign \
         --ks .keys/radiin.jks --ks-pass pass:radiin-local --ks-key-alias radiin \
-        --v4-signing-enabled false --out "$out/radiin.apk" "$out/radiin-unsigned.apk"
+        --v1-signing-enabled false --v4-signing-enabled false --alignment-preserved true \
+        --out "$out/radiin.apk" "$out/radiin-unsigned.apk"
     echo "built $out/radiin.apk${dev:+ (dev)}"
 }
 

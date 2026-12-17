@@ -34,7 +34,9 @@ MINGW* | MSYS* | CYGWIN*)
 *)
     windows='' exe=''
     root=$(pwd -P)
-    cc=${CC:-cc}
+    # clang, not cc: gcc numbers lines inside Janet's macros differently, which
+    # changes the boot image that tools/janet.sh generates.
+    cc=${CC:-clang}
     host_libs=(-lm -ldl -lrt -pthread)
     sdk=${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}
     ndk=${ANDROID_NDK_HOME:-${ANDROID_NDK_ROOT:-${ANDROID_NDK:-}}}
