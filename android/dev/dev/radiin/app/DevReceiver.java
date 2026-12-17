@@ -16,7 +16,7 @@ import java.util.List;
 import java.util.Set;
 
 /**
- * A REPL over adb, compiled only into `build.ps1 -Dev` builds and guarded by
+ * A REPL over adb, compiled only into `build.sh --dev` builds and guarded by
  * android.permission.DUMP, which adb shell holds and ordinary apps do not.
  */
 public final class DevReceiver extends BroadcastReceiver {

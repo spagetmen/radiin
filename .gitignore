@@ -5,3 +5,5 @@
 /.claude/
 *.apk
 *.jks
+/compile_commands.json
+/.cache/

@@ -5,7 +5,7 @@ then checks what lands in a real EditText:
 
     uinput -> InputReader -> key layout -> app window -> IME -> Janet -> InputConnection
 
-Needs `build.ps1 install -Dev`, Radiin as the current keyboard, and an unlocked
+Needs `build.sh install --dev`, Radiin as the current keyboard, and an unlocked
 phone. It refuses to inject anything unless a Radiin window has focus, and it
 puts your config back when it finishes.
 
