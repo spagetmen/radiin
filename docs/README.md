@@ -1,3 +1,5 @@
+<img src="icon.png" alt="" width="96" align="right">
+
 # Radiin
 
 Radiin turns a game controller into an Android keyboard. Two thumbsticks make a

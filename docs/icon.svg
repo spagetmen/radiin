@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="256" height="256">
+  <!-- Mirrors android/res/drawable/ic_launcher.xml + ic_mark.xml, cropped to the launcher's visible 72dp. -->
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="#0F1216"/>
+  <g fill="none" stroke-width="6">
+    <path stroke="#3A4554" d="M22,54 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"/>
+    <path stroke="#3A4554" d="M58,54 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"/>
+    <path stroke="#FFB454" d="M26.1,44.1 a14,14 0 0,1 19.8,0"/>
+    <path stroke="#FFB454" d="M72,68 a14,14 0 0,1 -14,-14"/>
+  </g>
+</svg>
