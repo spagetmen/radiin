@@ -6,7 +6,7 @@
 #   tools/janet.sh --check   fail unless vendor/janet is exactly what the source gives
 set -euo pipefail
 # shellcheck source=tools/env.sh
-source "$(dirname "$0")/env.sh"
+source "$(PATH="/usr/bin:$PATH" dirname "$0")/env.sh"
 
 case ${1:-} in
 '' | --check) ;;

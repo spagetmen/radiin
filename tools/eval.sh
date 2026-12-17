@@ -15,7 +15,7 @@ case ${1:-} in
 esac
 
 # shellcheck source=tools/env.sh
-source "$(dirname "$0")/env.sh"
+source "$(PATH="/usr/bin:$PATH" dirname "$0")/env.sh"
 find_adb
 
 b64=$(printf '%s' "$source_text" | base64 | tr -d '\r\n')

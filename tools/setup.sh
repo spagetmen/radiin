@@ -11,7 +11,7 @@
 set -euo pipefail
 start=$PWD
 # shellcheck source=tools/env.sh
-source "$(dirname "$0")/env.sh"
+source "$(PATH="/usr/bin:$PATH" dirname "$0")/env.sh"
 
 if [[ -z $windows ]]; then
     echo "On Linux, set ANDROID_HOME and ANDROID_NDK_HOME instead" >&2

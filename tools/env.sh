@@ -1,5 +1,7 @@
 # shellcheck shell=bash disable=SC2034
 # Sourced by the scripts: finds the tools on Windows (MSYS2, Git Bash) and Linux.
+# Started from PowerShell, bash would find Windows' find, sort and tar first.
+case $OSTYPE in msys* | cygwin*) export PATH="/usr/bin:$PATH" ;; esac
 export LC_ALL=C # same sort order, so same APK, everywhere
 
 cd "$(dirname "${BASH_SOURCE[0]}")/.."

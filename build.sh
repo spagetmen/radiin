@@ -9,7 +9,7 @@
 #   ./build.sh compdb          only write compile_commands.json (every target does)
 set -euo pipefail
 # shellcheck source=tools/env.sh
-source "$(dirname "$0")/tools/env.sh"
+source "$(PATH="/usr/bin:$PATH" dirname "$0")/tools/env.sh"
 
 target=apk dev=''
 for arg in "$@"; do
