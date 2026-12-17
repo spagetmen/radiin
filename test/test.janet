@@ -940,6 +940,33 @@
 (check= (get-in old-style [:layout :mirror]) true "and mirrors")
 (check= (old-style :version) 2 "and is version 2")
 
+# ---- the documentation is true
+
+(def lisp-doc (string/replace-all "\r" "" (slurp "docs/lisp.md")))
+
+(fresh)
+(var examples 0)
+(each chunk (array/slice (string/split "```janet\n" lisp-doc) 1)
+  (def src (string/slice chunk 0 (string/find "```" chunk)))
+  (++ examples)
+  (def [ok err] (protect (lisp-eval src "docs")))
+  (check ok (string "docs example " examples ": " err)))
+(each name ["shrug" "counter" "battery-card" "hud" "remind" "sign-off" "terminal-mode"
+            "insert-file" "media-volume"]
+  (def [ok err] (protect (run-command name)))
+  (check ok (string "docs command " name ": " err))
+  (put st :modal nil))
+(advance 5100)
+
+(def reference (string/slice lisp-doc (string/find "## Reference" lisp-doc)))
+(var documented 0)
+(each chunk (array/slice (string/split "| `(" reference) 1)
+  (def name (first (string/split " " (string/replace-all ")" " " chunk))))
+  (++ documented)
+  (check (get root-env (symbol name)) (string "docs list a missing function: " name)))
+(check (> documented 60) "the API reference was found")
+(table/clear open-panes)
+
 # ---- cost of one input sample
 
 (fresh)
