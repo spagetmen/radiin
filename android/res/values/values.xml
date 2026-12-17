@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Radiin</string>
+    <string name="helper_name">Radiin system actions</string>
+    <string name="helper_description">Lets Radiin bindings trigger Back, Home, Recents, Notifications, Quick Settings, Lock and Screenshot. It cannot read the screen and receives no events.</string>
+
+    <style name="Radiin" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+    <style name="Invisible" parent="@android:style/Theme.Translucent.NoTitleBar" />
+
+    <color name="background">#FF0F1216</color>
+    <color name="accent">#FFFFB454</color>
+</resources>

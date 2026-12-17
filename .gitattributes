@@ -1,0 +1,4 @@
+# LF everywhere: shell scripts need it, and lisp/ goes into the APK byte for byte.
+* text=auto eol=lf
+/vendor/** -text
+*.png binary

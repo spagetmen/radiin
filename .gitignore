@@ -1,0 +1,7 @@
+/build/
+/.toolchain/
+/.keys/
+# Third-party agent skills and local settings: not ours to redistribute.
+/.claude/
+*.apk
+*.jks
